@@ -44,7 +44,7 @@ jsDelivr 是国内 CDN，不通就依次换后面的节点。一键加源链接�
 | com.a0.mirror17ka | 1.0.0 | Mirror17 Keep Awake — 投屏期间禁止自动锁屏 |
 | com.a0.doubletapflipcameraplus | 0.0.7 | 双击翻转相机 |
 | com.a0.resumerecafterflip | 0.8.0 | 相机翻转打断录像后自动续录，停止时把各分段无损拼成一个完整视频 |
-| com.wangyuan.trollvnc | 3.2-293-2 | Mirror17 — iOS 端投屏服务端（TrollVNC），配套 Mac 客户端用 |
+| com.wangyuan.trollvnc | 3.2-352-1 | Mirror17 — iOS 端投屏服务端（TrollVNC），配套 Mac 客户端用 |
 
 > 列表里显示的名字默认取 deb control 里的 `Name:`。想覆盖它，在 `meta/<包名>.json` 里加
 > `"name": "新名字"` 即可（deb 本体不动）。现在三个包在用这个覆盖：
